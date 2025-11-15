@@ -1,0 +1,123 @@
+/* Base Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body Styling */
+body {
+  background-color: #f2f6fc;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Container Styling */
+.container {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  animation: slideUpFade 1s ease-out;
+}
+
+/* Header and Text */
+.container h1 {
+  color: #0077cc;
+  margin-bottom: 10px;
+  animation: scaleUp 0.5s ease-in-out;
+}
+
+.container p {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 14px;
+  opacity: 0;
+  animation: fadeIn 1.5s forwards;
+  animation-delay: 0.6s;
+}
+
+/* Form Inputs */
+input, select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  opacity: 0;
+  animation: fadeInUp 0.6s forwards;
+}
+
+input:nth-of-type(1) { animation-delay: 0.8s; }
+input:nth-of-type(2) { animation-delay: 1.0s; }
+input:nth-of-type(3) { animation-delay: 1.2s; }
+select { animation-delay: 1.4s; }
+
+/* Button Styling */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0077cc;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  opacity: 0;
+  animation: fadeInUp 0.6s forwards;
+  animation-delay: 1.6s;
+}
+
+button:hover {
+  background-color: #005fa3;
+  transform: scale(1.03);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUpFade {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
